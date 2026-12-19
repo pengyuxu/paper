@@ -1,0 +1,35 @@
+{
+  "version": "updated",
+  "split": "test",
+  "num_classes": 99,
+  "run1": {
+    "model": "riconv2_cls_v2_largest",
+    "n": 2308,
+    "epochs_trained": 250,
+    "best_val_acc": 0.934471,
+    "cache": "barisin_run1_preds_test.npz",
+    "acc": 0.9211438474870017,
+    "bal_acc": 0.824941374231899,
+    "prec_macro": 0.8619275809484364,
+    "rec_macro": 0.824941374231899,
+    "f1_macro": 0.8358354643638213,
+    "prec_weighted": 0.918670496589617,
+    "rec_weighted": 0.9211438474870017,
+    "f1_weighted": 0.9177580026452636
+  },
+  "run2": {
+    "model": "riconv2_cls_v2_features2_largest",
+    "n": 2308,
+    "epochs_trained": 250,
+    "best_val_acc": 0.944934,
+    "cache": "barisin_run2_preds_test.npz",
+    "acc": 0.9311091854419411,
+    "bal_acc": 0.8629361998987044,
+    "prec_macro": 0.8932060785791232,
+    "rec_macro": 0.8629361998987044,
+    "f1_macro": 0.8701399344250944,
+    "prec_weighted": 0.9314228225903431,
+    "rec_weighted": 0.9311091854419411,
+    "f1_weighted": 0.9279750609058818
+  }
+}

@@ -1,0 +1,137 @@
+{
+ "cells": {
+  "paper_test": {
+   "fps_free_rotation_vs_identity": {
+    "max_abs_logit_diff": 0.1484375,
+    "mean_abs_logit_diff": 0.0005103931150493537,
+    "n_disagree": 0,
+    "per_pass_same_pred_mean": 0.9999653829511034,
+    "same_pred_fraction": 1.0
+   },
+   "rot_off_fps_fixed": {
+    "acc": 0.9355257464301169,
+    "aurc": 0.014466584869456947,
+    "bal_acc": 0.8858478706779277,
+    "f1_macro": 0.8886671889142228
+   },
+   "rot_off_fps_free": {
+    "acc": 0.9394201644309823,
+    "aurc": 0.009978506158716377,
+    "bal_acc": 0.8762555778346847,
+    "f1_macro": 0.8812309074048149
+   },
+   "rot_on_fps_fixed": {
+    "acc": 0.9428818693206404,
+    "aurc": 0.00965561192739439,
+    "bal_acc": 0.8907956987242561,
+    "f1_macro": 0.8975505058789544
+   },
+   "rot_on_fps_free": {
+    "acc": 0.9394201644309823,
+    "aurc": 0.0099822991497773,
+    "bal_acc": 0.8762555778346847,
+    "f1_macro": 0.8812309074048149
+   }
+  },
+  "paper_val": {
+   "fps_free_rotation_vs_identity": {
+    "max_abs_logit_diff": 0.1484375,
+    "mean_abs_logit_diff": 0.0006927783798552095,
+    "n_disagree": 0,
+    "per_pass_same_pred_mean": 0.9999779735682819,
+    "same_pred_fraction": 1.0
+   },
+   "rot_off_fps_fixed": {
+    "acc": 0.9322687224669604,
+    "aurc": 0.011746490677306909,
+    "bal_acc": 0.8843680571157757,
+    "f1_macro": 0.8694083438010259
+   },
+   "rot_off_fps_free": {
+    "acc": 0.9388766519823789,
+    "aurc": 0.008609363921242143,
+    "bal_acc": 0.8972162857903726,
+    "f1_macro": 0.8877343148235133
+   },
+   "rot_on_fps_fixed": {
+    "acc": 0.9372246696035242,
+    "aurc": 0.008946508512117283,
+    "bal_acc": 0.8978425065033033,
+    "f1_macro": 0.8881726081993974
+   },
+   "rot_on_fps_free": {
+    "acc": 0.9388766519823789,
+    "aurc": 0.008607148036642006,
+    "bal_acc": 0.8972162857903726,
+    "f1_macro": 0.8877343148235133
+   }
+  },
+  "updated_test": {
+   "fps_free_rotation_vs_identity": {
+    "max_abs_logit_diff": 0.109375,
+    "mean_abs_logit_diff": 0.00041152146881898806,
+    "n_disagree": 0,
+    "per_pass_same_pred_mean": 1.0,
+    "same_pred_fraction": 1.0
+   },
+   "rot_off_fps_fixed": {
+    "acc": 0.9393414211438474,
+    "aurc": 0.009910133812640753,
+    "bal_acc": 0.8838971243787244,
+    "f1_macro": 0.8912652158560851
+   },
+   "rot_off_fps_free": {
+    "acc": 0.9436741767764298,
+    "aurc": 0.006830293766335426,
+    "bal_acc": 0.8980112975934419,
+    "f1_macro": 0.9029959655801677
+   },
+   "rot_on_fps_fixed": {
+    "acc": 0.9445407279029463,
+    "aurc": 0.00729676576169176,
+    "bal_acc": 0.9014455171949193,
+    "f1_macro": 0.9047143953634676
+   },
+   "rot_on_fps_free": {
+    "acc": 0.9436741767764298,
+    "aurc": 0.00682991637065337,
+    "bal_acc": 0.8980112975934419,
+    "f1_macro": 0.9029959655801677
+   }
+  },
+  "updated_val": {
+   "fps_free_rotation_vs_identity": {
+    "max_abs_logit_diff": 0.15625,
+    "mean_abs_logit_diff": 0.000626616763775792,
+    "n_disagree": 0,
+    "per_pass_same_pred_mean": 1.0,
+    "same_pred_fraction": 1.0
+   },
+   "rot_off_fps_fixed": {
+    "acc": 0.9322687224669604,
+    "aurc": 0.013926842889804412,
+    "bal_acc": 0.8668265628385966,
+    "f1_macro": 0.8628458113187498
+   },
+   "rot_off_fps_free": {
+    "acc": 0.9460352422907489,
+    "aurc": 0.010082658563312953,
+    "bal_acc": 0.8909334522466085,
+    "f1_macro": 0.8902930518089621
+   },
+   "rot_on_fps_fixed": {
+    "acc": 0.9465859030837004,
+    "aurc": 0.009285060432921467,
+    "bal_acc": 0.8840385591448188,
+    "f1_macro": 0.8847383625596272
+   },
+   "rot_on_fps_free": {
+    "acc": 0.9460352422907489,
+    "aurc": 0.010086392406725063,
+    "bal_acc": 0.8909334522466085,
+    "f1_macro": 0.8902930518089621
+   }
+  }
+ },
+ "run": "v3_noSynth_s2__best_model"
+}

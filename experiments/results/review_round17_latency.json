@@ -1,0 +1,64 @@
+{
+ "batch": 32,
+ "checkpoint": "work/paper/log/classification_shrec2025/v3_noSynth_s2/checkpoints/best_model.pth",
+ "device": "NVIDIA A40",
+ "n_timed": 160,
+ "native_K1": {
+  "clouds_per_second": 43.182436223203396,
+  "ms_per_cloud": 23.157563293352723,
+  "repeats_s": [
+   3.7052101269364357,
+   3.715911254985258
+  ],
+  "seconds_total": 3.7052101269364357
+ },
+ "patched_K1": {
+  "clouds_per_second": 25.61389402082971,
+  "cost_vs_K1": 1.0,
+  "ms_per_cloud": 39.04131090675946,
+  "repeats_s": [
+   6.246609745081514,
+   6.283687766990624
+  ],
+  "seconds_total": 6.246609745081514
+ },
+ "patched_K10": {
+  "clouds_per_second": 2.5750481134215337,
+  "cost_vs_K1": 9.946957451911786,
+  "ms_per_cloud": 388.34225845639594,
+  "repeats_s": [
+   62.13476135302335
+  ],
+  "seconds_total": 62.13476135302335
+ },
+ "patched_K2": {
+  "clouds_per_second": 12.786582899424584,
+  "cost_vs_K1": 2.003185231136489,
+  "ms_per_cloud": 78.20697741262848,
+  "repeats_s": [
+   12.58291649702005,
+   12.513116386020556
+  ],
+  "seconds_total": 12.513116386020556
+ },
+ "patched_K25": {
+  "clouds_per_second": 0.9076810929946394,
+  "cost_vs_K1": 28.219045453865128,
+  "ms_per_cloud": 1101.7085270563257,
+  "repeats_s": [
+   176.2733643290121
+  ],
+  "seconds_total": 176.2733643290121
+ },
+ "patched_K5": {
+  "clouds_per_second": 5.1323531666049185,
+  "cost_vs_K1": 4.990672541300086,
+  "ms_per_cloud": 194.842398318724,
+  "repeats_s": [
+   31.17478373099584,
+   31.312678265967406
+  ],
+  "seconds_total": 31.17478373099584
+ },
+ "repeats": 2
+}
